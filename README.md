@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 ## Im nothikhaixd, 'khai' for short.
 
-=> 3rd year physics undergrad student\
-=> i use arch btw + hyprland (now eos)\
-=> mocha enthusiast\
+=> 4th year physics undergrad student\
+=> i use nixos btw + hyprland \
+=> mocha enthusiast \
 => loves to sleep
