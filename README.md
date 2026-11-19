@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 -->
 ## Im nothikhaixd, 'khai' for short.
 
-=> physics undergrad\
+=> physics grad\
 => i use arch btw\
 => mocha enthusiast\
