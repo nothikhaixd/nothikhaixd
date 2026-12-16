@@ -19,3 +19,4 @@ Here are some ideas to get you started:
 => physics grad\
 => i use arch btw\
 => mocha enthusiast\
+=> local llms ftw!\
